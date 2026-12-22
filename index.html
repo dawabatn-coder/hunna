@@ -65,7 +65,7 @@ nav output{min-width:92px;text-align:center;color:var(--muted);font-size:15px}
   const pad = n => String(n).padStart(3, "0");
 
   // The book reads right-to-left, so pages are loaded in reverse and the book opens at its last index.
-  const srcs = Array.from({length: N}, (_, i) => `p/${pad(N - i)}.jpg`);
+  const srcs = Array.from({length: N}, (_, i) => `${pad(N - i)}.jpg`);
   const toIdx = p => N - p;            // physical page (1..N) -> index in srcs
   const toPage = i => N - i;
 
